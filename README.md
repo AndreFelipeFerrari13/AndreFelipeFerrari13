@@ -6,9 +6,9 @@
 
 Maringá, PR — Brasil 🇧🇷
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9felipeferrari)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9felipeferrari/)
 [![Repositórios](https://img.shields.io/badge/Repositórios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndreFelipeFerrari13?tab=repositories)
-[![Aberto a oportunidades](https://img.shields.io/badge/Aberto%20a%20oportunidades-2EA44F?style=for-the-badge)](https://www.linkedin.com/in/andr%C3%A9felipeferrari)
+[![Aberto a oportunidades](https://img.shields.io/badge/Aberto%20a%20oportunidades-2EA44F?style=for-the-badge)](https://www.linkedin.com/in/andr%C3%A9felipeferrari/)
 
 </div>
 
@@ -21,7 +21,7 @@ Maringá, PR — Brasil 🇧🇷
 - 🧩 No projeto em grupo **LhamaLog**, uma plataforma de monitoramento de logs para empresas, atuei nas histórias de usuário, diagramas, integração com gateway de pagamento e marketing.
 - 🚀 Aqui no GitHub compartilho projetos e atividades da graduação com **APIs REST**, **Java**, **Python**, **React** e **TypeScript**.
 - 🎯 Aberto a oportunidades de primeiro emprego em TI: desenvolvimento, suporte, QA ou dados.
-- 📫 Contato pelo [LinkedIn](https://www.linkedin.com/in/andr%C3%A9felipeferrari).
+- 📫 Contato pelo [LinkedIn](https://www.linkedin.com/in/andr%C3%A9felipeferrari/).
 
 ---
 
