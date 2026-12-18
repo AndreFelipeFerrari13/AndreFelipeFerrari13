@@ -19,7 +19,7 @@ Maringá, PR — Brasil 🇧🇷
 - 🎓 Recém-formado em **Engenharia de Software** pela UniCesumar (diploma em março de 2027).
 - 💼 Antes da área de TI, trabalhei quase 4 anos com atendimento ao cliente, começando no estoque e depois como vendedor — o que me trouxe boa comunicação, organização e foco em resolver problemas.
 - 🧩 No projeto em grupo **LhamaLog**, uma plataforma de monitoramento de logs para empresas, atuei nas histórias de usuário, diagramas, integração com gateway de pagamento e marketing.
-- 🚀 Aqui no GitHub compartilho projetos e atividades da graduação com **APIs REST**, **Java**, **Python**, **React** e **TypeScript**.
+- 🚀 Aqui no GitHub compartilho projetos pessoais e atividades da graduação com **APIs REST**, **Java**, **Python**, **React** e **TypeScript**.
 - 🎯 Aberto a oportunidades de primeiro emprego em TI: desenvolvimento, suporte, QA ou dados.
 - 📫 Contato pelo [LinkedIn](https://www.linkedin.com/in/andr%C3%A9felipeferrari/).
 
@@ -60,6 +60,25 @@ Maringá, PR — Brasil 🇧🇷
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+---
+
+## 🚀 Projetos pessoais
+
+- **[Ferrari](https://github.com/AndreFelipeFerrari13/Ferrari)** — Aplicação desktop desenvolvida com React e Electron.
+
+---
+
+## 🎓 Projetos da Faculdade (UniCesumar)
+
+- **[POOATIVIDADEPRATICA2](https://github.com/AndreFelipeFerrari13/POOATIVIDADEPRATICA2)** — API Kanban em Java com Spring Boot, Spring Security (JWT) e H2.
+- **[atividaderafael](https://github.com/AndreFelipeFerrari13/atividaderafael)** — API de eventos acadêmicos em TypeScript com NestJS, TypeORM e PostgreSQL.
+- **[api-biblioteca-jogos-v2](https://github.com/AndreFelipeFerrari13/api-biblioteca-jogos-v2)** — API REST de biblioteca de jogos em Python com FastAPI e autenticação Bearer.
+- **[avaliacao2bimestre](https://github.com/AndreFelipeFerrari13/avaliacao2bimestre)** — MediBalance, aplicação front-end em React, TypeScript e Tailwind CSS com estruturas de dados (árvore AVL, tabela hash e fila de prioridade).
+- **[trabalho-ia-credito](https://github.com/AndreFelipeFerrari13/trabalho-ia-credito)** — Modelo de machine learning em Python (Pandas e scikit-learn) para análise de aprovação de crédito.
+- **[Sistema-de-Cadastro-de-Produtos-em-Java](https://github.com/AndreFelipeFerrari13/Sistema-de-Cadastro-de-Produtos-em-Java)** — Sistema de cadastro de produtos em Java.
+
+> Veja também todas as demais atividades e exercícios da graduação em [todos os repositórios](https://github.com/AndreFelipeFerrari13?tab=repositories).
 
 ---
 
